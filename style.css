@@ -1,0 +1,32 @@
+body {
+  background: hsl(212, 45%, 89%);
+  font-family: Arial, Helvetica, sans-serif;
+  box-sizing: border-box;
+  margin: 0px;
+  padding: 0px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+}
+
+.card {
+  background-color: white;
+  width: 320px;
+  padding: 16px;
+  border-radius: 20px;
+  text-align: center;
+
+
+}
+
+.QR {
+  width: 100%;
+  border-radius: 12px;
+  display: block;
+  margin-bottom: 18px;
+}
+
+.text {
+  color: hsl(216, 15%, 48%);
+}
